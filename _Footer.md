@@ -1,2 +1,1 @@
 ![](https://www.wirelesseducation.org/wp-content/uploads/2016/03/footer.png)
-![](https://www.google.ro/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwiiv_r7hb7TAhWGyRQKHUk1BPQQjRwIBw&url=http%3A%2F%2Fkyokushin-kan.bg%2Fimages%2F&psig=AFQjCNF1u_S8eUHy5A7wdxwdBRWR5J16Og&ust=1493156068583682)
