@@ -1,1 +1,0 @@
-![](https://www.wirelesseducation.org/wp-content/uploads/2016/03/footer.png)
