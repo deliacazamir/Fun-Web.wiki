@@ -28,7 +28,7 @@
 7. Now you can play with RoboMongo.  A nice looking GUI for MongoDB. Do not forget to start the database before using RoboMongo'(see Step 2)'.
 
 ## Starting the project
-1. Run in cmd `mongod.exe --dbpath "c:\Users\Delia C\Desktop\FunWebAuth\db"
+1. Run in cmd `mongod.exe --dbpath "c:\Users\Delia C\Desktop\FunWebAuth\db"`
 2. Start RoboMongo
 3. In cmd `cd Desktop\FunWebAuth` 
 4. Run `npm start`
