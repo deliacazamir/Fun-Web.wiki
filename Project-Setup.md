@@ -32,7 +32,7 @@
 2. Start RoboMongo
 3. In cmd `cd Desktop\FunWebAuth` 
 4. Run `npm start`
-
+5. In the browser : [localhost](http://localhost:3000/]
 
 ## It would be nice to have:
 1. MongoDB as a service
