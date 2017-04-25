@@ -26,3 +26,14 @@
 5. Type `db.usercollection.insert({ "username" : "delia.cazamir", "email" : "delia.cazamir@gmail.com" })` to insert a username and email in the new table `usercollection`. 
 6. If the table doesn't exist then type after inserting data `db.userscollection.find().pretty()`
 7. Now you can play with RoboMongo.  A nice looking GUI for MongoDB. Do not forget to start the database before using RoboMongo'(see Step 2)'.
+
+## Starting the project
+1. Run in cmd `mongod.exe --dbpath "c:\Users\Delia C\Desktop\FunWebAuth\db"
+2. Start RoboMongo
+3. In cmd `cd Desktop\FunWebAuth` 
+4. Run `npm start`
+
+
+## It would be nice to have:
+1. MongoDB as a service
+2. Bower?! or something that compiles the project
