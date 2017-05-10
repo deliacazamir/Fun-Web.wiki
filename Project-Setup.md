@@ -27,6 +27,8 @@
 6. If the table doesn't exist then type after inserting data `db.userscollection.find().pretty()`
 7. Now you can play with RoboMongo.  A nice looking GUI for MongoDB. Do not forget to start the database before using RoboMongo'(see Step 2)'.
 
+[MongoDB Installation](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
+
 ## Starting the project
 1. Run in cmd `mongod.exe --dbpath "c:\Users\Delia C\Desktop\FunWebAuth\db"`
 2. Start RoboMongo
