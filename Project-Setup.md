@@ -1,8 +1,9 @@
 ## Installed applications
-1. [NodeJs](https://nodejs.org/en/download/)
-2. [MongoDB](https://www.mongodb.com/dr/fastdl.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-3.4.4-signed.msi/download)
-3. [RoboMongo](https://robomongo.org/download)
-
+1. [XAMPP](https://nodejs.org/en/download/)
+2. [MySQL](https://www.mongodb.com/dr/fastdl.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-3.4.4-signed.msi/download)
+3. [Phaser](https://robomongo.org/download)
+4. [Facebook SDK] (https://github.com/facebook/php-graph-sdk/blob/5.5/docs/getting_started.md)
+5. [Composer](https://getcomposer.org/download/)
 ## Configuration
 
 1. Open a Command Line ( Start->Run-> cmd) and type `npm install -g express-generator`
